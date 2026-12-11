@@ -66,6 +66,8 @@ $ANDROID_HOME/build-tools/35.0.0/apksigner sign --ks thread-release.jks \
 adb install thread-release.apk
 ```
 
+מפתח החתימה של הגרסה המותקנת (`thread-release.jks`, alias `thread`) נמצא אצל בעל הפרויקט ולא נשמר ב-repo. כדי לבנות עדכון בסשן חדש, צריך לספק את הקובץ ואת הסיסמה. בבנייה, לשנות `versionCode` ב-`app/build.gradle.kts` לערך גבוה יותר.
+
 שמרו את קובץ ה-keystore ואת הסיסמה. בלי אותו מפתח אי אפשר להתקין עדכון מעל הגרסה הקיימת בלי למחוק אותה, ומחיקה מוחקת את המידע.
 
 ## מגבלות ידועות
